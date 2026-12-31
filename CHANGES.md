@@ -4,6 +4,10 @@ moodle-tool_coursefields
 Changes
 -------
 
+### Unreleased
+
+* 2026-12-31 - Align README.md and SECURITY.md with our organization's revised documentation standards.
+
 ### v5.3-r3
 
 * 2026-11-15 - Improvement: Do not load the whole course list of the category during the web request for site admins anymore when checking if courses will be skipped, as site admins are allowed to edit all courses anyway.
